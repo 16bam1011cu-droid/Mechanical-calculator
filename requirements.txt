@@ -1,0 +1,3 @@
+# MechCalc — no external dependencies for the core library
+# Optional: install pytest to run the test suite
+pytest>=7.0
